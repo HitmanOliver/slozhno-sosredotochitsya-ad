@@ -4,7 +4,25 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    
     <title>Сложно сосредоточиться</title>
+    
+    <!-- Фавиконки -->
+    <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
+    
+    <!-- Подключение шрифтов -->
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    
+    <!-- Подключение стилей в правильном порядке -->
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
+    
     <script src="./scripts/script.js"></script>
   </head>
   <body class="page">
@@ -12,29 +30,91 @@
       <nav class="header__theme-menu">
         <ul class="header__theme-menu-list">
           <li class="header__theme-menu-item">
-            <button
-              class="header__theme-menu-button header__theme-menu-button_type_light"
-            >
-              День
-            </button>
+            <button class="header__theme-menu-button header__theme-menu-button_type_light">День</button>
           </li>
           <li class="header__theme-menu-item">
-            <button
-              class="header__theme-menu-button header__theme-menu-button_active header__theme-menu-button_type_auto"
-              disabled
-            >
-              Авто
-            </button>
+            <button class="header__theme-menu-button header__theme-menu-button_active header__theme-menu-button_type_auto" disabled>Авто</button>
           </li>
           <li class="header__theme-menu-item">
-            <button
-              class="header__theme-menu-button header__theme-menu-button_type_dark"
-            >
-              Неон
-            </button>
+            <button class="header__theme-menu-button header__theme-menu-button_type_dark">Неон</button>
           </li>
         </ul>
       </nav>
+      
+      <!-- Декоративный элемент REC -->
+      <span class="header__rec decorated-zone__rec" aria-hidden="true">REC</span>
+      
+      <h1 class="header__title">
+        <span class="title-decor">сложно</span><br />
+        сосредоточиться
+      </h1>
     </header>
+
+    <main class="main">
+      <!-- Секция 1 -->
+      <section class="section section_type_start">
+        <h2 class="section__title title-decor">Сложно сосредоточиться</h2>
+        <div class="section__content">
+          <article class="card">
+            <h3 class="card__title title-decor">Почему так?</h3>
+            <p class="card__text">
+              Мозг постоянно отвлекается на шум, уведомления и визуальный беспорядок. 
+              Это расходует когнитивный ресурс, из-за чего сложно удерживать внимание на одной задаче.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="card__title title-decor">Что делать?</h3>
+            <p class="card__text">
+              Уберите телефон, создайте тишину, разбейте задачу на мелкие шаги. 
+              И дайте себе время на отдых, чтобы восстановить ресурс.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Секция 2 -->
+      <section class="section section_type_concentration">
+        <h2 class="section__title title-decor">Как концентрироваться лучше</h2>
+        <div class="section__content">
+          <article class="card">
+            <h3 class="card__title card__title_regular title-decor">Метод Помодоро</h3>
+            <p class="card__text">
+              Работайте 25 минут, отдыхайте 5. Это помогает держать фокус и не перегорать.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="card__title card__title_regular title-decor">Один экран</h3>
+            <p class="card__text">
+              Используйте один монитор для работы и не открывайте лишние вкладки в браузере.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="card__title card__title_regular title-decor">Ссылка на источник</h3>
+            <p class="card__text">
+              Подробнее о методах можно почитать <a href="https://ru.wikipedia.org/wiki/Помодоро_(техника)" class="card__link" target="_blank" rel="noopener noreferrer">здесь</a>.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Секция 3 (Галерея) -->
+      <section class="section section_type_gallery">
+        <h2 class="section__title title-decor">Галерея</h2>
+        <div class="gallery">
+          <img src="./images/sunset.png" alt="Закат над морем" class="gallery__image" loading="lazy" />
+          <img src="./images/ice-cream.png" alt="Мороженое в вафельном рожке" class="gallery__image" loading="lazy" />
+          <img src="./images/tape.png" alt="Кассета" class="gallery__image" loading="lazy" />
+          <img src="./images/books.png" alt="Стопка книг" class="gallery__image" loading="lazy" />
+          <img src="./images/street.png" alt="Улица города" class="gallery__image" loading="lazy" />
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer decorated-zone">
+      <h2 class="footer__title">
+        <span class="title-decor">сложно</span><br />
+        сосредоточиться
+      </h2>
+    </footer>
   </body>
 </html>
